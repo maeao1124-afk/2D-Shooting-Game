@@ -5,10 +5,10 @@ _ Unityを利用して開発した2Dシューティングゲーム。
 _ プレイヤーを操作して敵の弾を避けながら、敵を倒してスコアを獲得するゲーム。
 
 ## 開発環境
--Unity
--C#
--Unity Input System
--Visual Studio
+- Unity
+- C#
+- Unity Input System
+- Visual Studio
 
 ## 実装機能
 -プレイヤーの移動
