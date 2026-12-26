@@ -7,7 +7,7 @@ Unityを利用して開発した2Dシューティングゲーム。
 ## ゲーム画像
 ![プレイ画像](image/image_gameplay.png)
 
-##プレイ映像
+## プレイ映像
 [プレイ映像はこちら](video/video_gameplay.mp4)
 
 ## 操作方法
